@@ -1,0 +1,3 @@
+hello world
+c programming is interesting
+data structures and algorithms

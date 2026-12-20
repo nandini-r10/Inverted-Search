@@ -1,0 +1,3 @@
+hello everyone
+welcome to c programming
+data structures
